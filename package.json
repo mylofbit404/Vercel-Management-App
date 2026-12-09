@@ -1,0 +1,35 @@
+{
+  "name": "vercel-management-app",
+  "version": "1.9.0",
+  "description": "Self-hosted website for managing Vercel projects, deployments, scopes, teams, and accounts across free and paid tiers. Runs on Vercel free tier or any Node machine.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.json && vite build",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "preview": "vite preview",
+    "start": "npm run build && node server.mjs",
+    "serve": "node server.mjs",
+    "audit": "npm audit --audit-level=high",
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\"",
+    "screenshot": "node scripts/screenshot.mjs",
+    "set-credentials": "node scripts/set-app-credentials.mjs",
+    "ui-audit": "node scripts/ui-audit.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.0",
+    "@vitejs/plugin-react": "4.3.4",
+    "typescript": "5.5.4",
+    "vite": "8.4.1"
+  }
+}

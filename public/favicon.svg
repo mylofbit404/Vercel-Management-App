@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Vercel Management App">
+  <rect width="32" height="32" rx="6" fill="#0a0a0a"/>
+  <path d="M9 22V10h2.6l4.4 7.2L20.4 10H23v12h-2.4v-7.6L16.2 19h-.4l-4.4-4.6V22H9z" fill="#fafafa"/>
+  <rect x="9" y="24.5" width="14" height="1.8" rx="0.9" fill="#047857"/>
+</svg>
